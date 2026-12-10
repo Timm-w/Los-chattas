@@ -3,6 +3,8 @@ services:
     build: ./server
     networks:
       - chatt-nat
+    mem_limit: 64m
+    cpus: "0.5"
 
   klient1:
     build: ./klient
